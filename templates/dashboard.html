@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="nav">
+    <div>💼 Job Tracker</div>
+
+    <div>
+        <a href="/">>
+🏠Home</a>
+        <a href="/add">> ➕Add</a>
+        <a href="/dashboard">>
+📊Dashboard</a>
+        <a href="/logout">>
+🔐Logout</a>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="card">Total Jobs: {{ total }}</div>
+    <div class="card">Applied: {{ applied }}</div>
+    <div class="card">Interview: {{ interview }}</div>
+    <div class="card">Selected: {{ selected }}</div>
+    <div class="card">Rejected: {{ rejected }}</div>
+
+</div>
+
+</body>
+</html>

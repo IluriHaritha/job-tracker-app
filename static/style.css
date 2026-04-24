@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: Arial;
+
+    background-image: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    padding-top: 70px;
+
+    /* FIX overflow */
+    overflow-x: hidden;
+}
+
+/* NAVBAR FIX (IMPORTANT) */
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    background: rgba(0,0,0,0.85);
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 20px;
+    box-sizing: border-box;
+
+    z-index: 1000;
+}
+
+/* NAV ITEMS */
+.nav div {
+    display: flex;
+    gap: 12px;
+    flex-wrap: nowrap;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+
+    padding: 6px 10px;
+    border-radius: 6px;
+
+    white-space: nowrap;
+}
+
+.nav a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* 🔥 CENTER CONTAINER */
+.container {
+    min-height: 85vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    text-align: center;
+    padding: 20px;
+}
+
+/* 🔥 LOGIN / FORM BOX (BIGGER) */
+.box {
+    background: rgba(255,255,255,0.95);
+
+    padding: 30px;
+
+    width: 90%;
+    max-width: 420px;   /* bigger login box */
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* CARDS */
+.card {
+    background: rgba(255,255,255,0.92);
+
+    padding: 18px;
+    margin: 10px;
+
+    border-radius: 12px;
+
+    width: 90%;
+    max-width: 420px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* INPUTS */
+input, select {
+    width: 100%;
+    padding: 14px;
+
+    margin: 10px 0;
+
+    font-size: 16px;
+
+    border-radius: 8px;
+    border: 1px solid #ccc;
+
+    box-sizing: border-box;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 14px;
+
+    font-size: 16px;
+
+    background: #ff6b6b;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+}
+
+/* ERROR MESSAGE */
+.error {
+    color: red;
+    font-size: 15px;
+    margin-bottom: 10px;
+}

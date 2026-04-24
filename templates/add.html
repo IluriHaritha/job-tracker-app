@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Job</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="nav">
+    <div>💼 Job Tracker</div>
+
+    <div>
+        <a href="/">>
+🏠Home</a>
+        <a href="/add">➕Add</a>
+        <a href="/dashboard">>
+📊Dashboard</a>
+        <a href="/logout">>
+🔐Logout</a>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="box">
+
+        <h2>> ➕Add Job</h2>
+
+        <form method="POST">
+            <input type="text" name="company" placeholder="🏢company">
+            <input type="text" name="role" placeholder="💼role">
+
+            <select name="status">
+                 <option>📌 Applied</option>
+    <option>📞 Interview</option>
+    <option>✅ Selected</option>
+    <option>❌ Rejected</option>
+            </select>
+
+            <button>Add Job</button>
+        </form>
+
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>
